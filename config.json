@@ -1,0 +1,10 @@
+{
+  "repos": [
+    "openai/codex",
+    "anysphere/cursor"
+  ],
+  "users": [
+    "openai",
+    "anysphere"
+  ]
+}
